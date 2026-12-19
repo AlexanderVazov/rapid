@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environment
+.venv/
+
+# Tools
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Secrets: never commit credentials
+.env
+.env.*
+*.pem
+.aws/
+credentials
+
+# AWS / LocalStack / IaC
+.aws-sam/
+.localstack/
+.terraform/
+*.tfstate*
+cdk.out/
+
+# Editors
+.vscode/
